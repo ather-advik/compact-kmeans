@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "01-compact-kmeans"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software; review authorship before citation."
+abstract: "A minimal deterministic Lloyd k-means implementation for small numeric datasets. It validates finite, equal-dimension vectors, uses deterministic tie-breaking, retains an old center when a cluster empties, and returns centers, labels and inertia."
