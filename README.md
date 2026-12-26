@@ -32,6 +32,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 The first-k initialization can land in a poor local minimum and depends on row order. Scale features before clustering, try multiple initializations, and compare results for real analysis. Finite equal-dimensional inputs are required; this implementation does not claim a globally optimal partition.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
